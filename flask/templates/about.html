@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+</head>
+<body>
+    <h1>About me</h1>
+    <p>Hello, {{ name }}!</p>
+    <p>I am {{ age }} years old.</p>
+    <p>My hobbies are:
+        <ul>
+            {% for hobby in hobbies %}
+                <li>{{ hobby }}</li>
+            {% endfor %}
+        </ul>
+    </p>
+    <p>I live in {{ city }}.</p>
+</body>
+</html>
